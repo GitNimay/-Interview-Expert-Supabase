@@ -1,0 +1,8 @@
+{
+  "name": "Copy of HireAI - AI-Powered Interview Platform",
+  "description": "A comprehensive platform for candidates and recruiters featuring AI-driven job matching, resume optimization, mock interviews, and automated candidate evaluation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
